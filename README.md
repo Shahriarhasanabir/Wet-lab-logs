@@ -1,8 +1,10 @@
 # Wet-Lab Log
 
-Bench notes from my work in biotechnology, documented honestly, photos included.
+Bench notes from my work in biotechnology, documented with honesty and photos included.
 
 I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Genetic Engineering at Islamic University, Kushtia, Bangladesh. This log records what I actually did at the bench, what worked, what was skipped, and what I would do differently next time.
+
+Explore my day to day learning experiences.
 
 ## Protein work
 
