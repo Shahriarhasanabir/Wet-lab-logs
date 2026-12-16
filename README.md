@@ -10,7 +10,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 
 ## Microbiology
 
-Entries will be added here as the work is documented.
+- [Bacteriophage isolation and plaque assay](entries/bacteriophage-isolation-plaque-assay.md) - hands-on practical work, wastewater sample, Kushtia
 
 ## Nanogel work
 
