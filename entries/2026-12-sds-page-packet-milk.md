@@ -2,6 +2,8 @@
 
 12 to 14 December 2026
 
+Before this, we had also tried SDS-PAGE on insulin in another lab, under Najmul sir. That one did not work well, so this practical was my second attempt at the technique.
+
 Our teacher first took the full workflow in class on 12 December, from sample collection all the way to immunoassay. The practical itself ran over the next two days. My sample was packet milk, not fresh cow milk as I first wrote in my note.
 
 We worked in multiple groups and the class did three samples in total: packet milk, egg, and liver. My group had the packet milk. From the protocol sheet, the egg sample was prepared by mixing 100 microlitres of egg with 900 microlitres of PBS. The liver sample was mouse liver tissue, about 20 to 30 milligrams, homogenised in RIPA buffer with sonication pulses and centrifuged at 10,000 to 12,000 g to collect the protein supernatant. I learned how all three were prepared, even though my own hands were on the milk one.
