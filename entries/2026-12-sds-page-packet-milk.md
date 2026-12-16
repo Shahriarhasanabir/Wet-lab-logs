@@ -37,3 +37,13 @@ This is the result gel. The lanes are numbered 1 to 10, with the starting point 
 ![SDS-PAGE practical, December 2026](../images/2026-12-sds-page-3.jpg)
 
 ![SDS-PAGE result gel, lanes 1 to 10, December 2026](../images/2026-12-sds-page-result-gel.jpg)
+
+The next day, 15 December, I observed how to use the gel-doc and helped optimise its colour and configuration. The machine, a Vilber BIO-PRINT, used to be broken. Azad bhai fixed it, and we ran gel-doc photography on it for the first time. From him I learned how to keep the gel in a zipper plastic bag cut open from both sides.
+
+At first the photos were bad. I told him the reason might be lack of blue or purple light in the light source. The settings were around 138 milliseconds exposure, zoom 4, and the focus was adjusted until the bands were visible. I asked him to try changing the colour formation and system, and that came back beautifully, the bands were visible in a better formation, black and white.
+
+I do not have the gel-doc photos right now. From this experience I learned how to use the gel-doc machine, and I can operate it by myself.
+
+![Vilber BIO-PRINT gel-doc, 15 December 2026](../images/gel-doc-vilber-bio-print.jpg)
+
+![Stained SDS-PAGE gel kept in a plastic bag, December 2026](../images/sds-page-stained-gel.jpg)
