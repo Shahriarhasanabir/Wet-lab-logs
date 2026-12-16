@@ -1,6 +1,6 @@
 # Bacteriophage isolation and plaque assay
 
-This is hands-on learning work I did, not a research project. I am keeping it in the log because the skills are real and I want the record to be honest about what level it was.
+This is hands-on learning work I did. I am keeping it in the log because the skills are real and I want the record to be honest about what level it was.
 
 ## What was done
 
