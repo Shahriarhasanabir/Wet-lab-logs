@@ -22,4 +22,24 @@ Wastewater is a practical source of phage because host bacteria are already pres
 
 I can do the basic workflow with guidance. I have not characterised any phage from this work, no host range testing, no titre calculation kept, no sequencing. If I do this again, I want to record the host strain, the dilution series, and the plaque count properly so a titre can be calculated.
 
-Photos and exact dates to be added.
+## Photos
+
+![Syringe filter used for the phage preparation, February 2026](../images/phage-syringe-filter.jpg)
+
+Syringe filter, used to remove bacterial cells and debris from the phage preparation.
+
+![Pipetting in the biosafety cabinet, 2 December 2026](../images/phage-bsc-pipetting.jpg)
+
+Working in the biosafety cabinet, 2 December 2026.
+
+![Spot plating on divided plates in the biosafety cabinet](../images/phage-spot-plating-bsc.jpg)
+
+Spot plating on divided plates.
+
+![Spot assay plate with clear lysis zones](../images/phage-spot-assay-plate.jpg)
+
+Spot assay plate. The clear zones are where the phage lysed the bacterial lawn.
+
+![Plaque plate with individual plaques](../images/phage-plaque-plate.jpg)
+
+Plaque plate. Individual plaques are visible across the lawn.
