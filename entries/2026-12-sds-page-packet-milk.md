@@ -4,6 +4,18 @@
 
 Before this, we had also tried SDS-PAGE on insulin in another lab, under Najmul sir. That one did not work well. Insulin is quite small, about 5.8 kilodaltons, so on a normal SDS-PAGE gel it is hard to screen properly, it runs too close to the dye front and can run off the gel. A higher percentage or tricine gel is needed for a protein that small. So this practical was my second attempt at the technique.
 
+Photos from that earlier insulin attempt, 7 December 2026:
+
+![Insulin SDS-PAGE class with Najmul sir, December 2026](../images/insulin-sds-page-class.jpg)
+
+![Insulin sample box, December 2026](../images/insulin-sample-box.jpg)
+
+![Pipetting during the insulin SDS-PAGE attempt, December 2026](../images/insulin-sds-page-pipetting.jpg)
+
+![Biometra electrophoresis chamber during the insulin run, December 2026](../images/insulin-sds-page-chamber.jpg)
+
+![Biometra electrophoresis chamber, another view, December 2026](../images/insulin-sds-page-chamber-2.jpg)
+
 Our teacher first took the full workflow in class on 12 December, from sample collection all the way to immunoassay. The practical itself ran over the next two days. My sample was packet milk, not fresh cow milk as I first wrote in my note.
 
 We worked in multiple groups and the class did three samples in total: packet milk, egg, and liver. My group had the packet milk. From the protocol sheet, the egg sample was prepared by mixing 100 microlitres of egg with 900 microlitres of PBS. The liver sample was mouse liver tissue, about 20 to 30 milligrams, homogenised in RIPA buffer with sonication pulses and centrifuged at 10,000 to 12,000 g to collect the protein supernatant. I learned how all three were prepared, even though my own hands were on the milk one.
