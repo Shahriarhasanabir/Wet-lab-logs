@@ -1,10 +1,8 @@
 # Wet-Lab Log
 
-Bench notes from my work in biotechnology, documented with honesty and photos included.
+Bench notes from my work in biotechnology, documented honestly, photos included.
 
 I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Genetic Engineering at Islamic University, Kushtia, Bangladesh. This log records what I actually did at the bench, what worked, what was skipped, and what I would do differently next time.
-
-Explore my day to day learning experiences.
 
 ## Protein work
 
@@ -18,6 +16,7 @@ Explore my day to day learning experiences.
 ## Animal work
 
 - [Mouse handling, feeding and dissection observation](entries/mouse-handling-dissection-observation.md) - November to December 2026
+- [Animal cell culture, chicken liver cells](entries/2026-08-animal-cell-culture-chicken-liver.md) - August 2026
 
 ## Nanogel work
 
