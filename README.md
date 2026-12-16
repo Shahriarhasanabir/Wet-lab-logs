@@ -1,2 +1,21 @@
-# Wet-lab-logs
-This Repository contains wet lab logs of my day to day lab life and what I'm learning everyday. 
+# Wet-Lab Log
+
+Bench notes from my work in biotechnology, documented honestly, photos included.
+
+I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Genetic Engineering at Islamic University, Kushtia, Bangladesh. This log records what I actually did at the bench, what worked, what was skipped, and what I would do differently next time.
+
+## Protein work
+
+- [SDS-PAGE, packet milk sample](entries/2026-12-sds-page-packet-milk.md) - 12 to 14 December 2026
+
+## Microbiology
+
+Entries will be added here as the work is documented.
+
+## Nanogel work
+
+Entries will be added here as the work is documented.
+
+## How this log is kept
+
+Each piece of work gets its own entry, with its own photos. Method steps are written plainly, and if a step was skipped, the entry says so. I would rather have an honest log than a polished one.

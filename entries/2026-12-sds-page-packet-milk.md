@@ -1,0 +1,23 @@
+# SDS-PAGE, packet milk sample
+
+12 to 14 December 2026
+
+Our teacher first took the full workflow in class on 12 December, from sample collection all the way to immunoassay. The practical itself ran over the next two days. My sample was packet milk, not fresh cow milk as I first wrote in my note.
+
+The milk was diluted in PBS and the fat layer was removed. The sample was mixed with Laemmli buffer and heated at 95°C for 5 minutes. The Bradford assay was supposed to be done before loading, but after heating there was simply no time left, so it was skipped and equal volumes were loaded instead of equal amounts of protein. That means I can talk about the size of the bands, but I cannot honestly compare how strong one lane is against another.
+
+Casting the gel was the part that needed the most patience. In different chambers the difficulties may change, the comb, the sealing, how fast the gel sets, small things like that decide whether the wells come out clean or not. I also learned how to use the gel doc to capture the band picture.
+
+What I would do differently next time: finish the Bradford first, even if it means starting earlier, because without it half the interpretation is gone. I can now do the basic SDS-PAGE workflow myself, but I still want more practice with casting and loading before I would call it fully independent.
+
+This is the result gel. The lanes are numbered 1 to 10, with the starting point marked beside lane 1, and clear blue bands are visible. I still need to write here which lane was mine, what was loaded in the other lanes, and whether one lane was a marker. The photo alone does not tell that, so I should not guess band sizes from it yet.
+
+![SDS-PAGE gel casting, December 2026](../images/2026-12-sds-page-gel-casting.jpg)
+
+![SDS-PAGE practical, December 2026](../images/2026-12-sds-page-1.jpg)
+
+![SDS-PAGE practical, December 2026](../images/2026-12-sds-page-2.jpg)
+
+![SDS-PAGE practical, December 2026](../images/2026-12-sds-page-3.jpg)
+
+![SDS-PAGE result gel, lanes 1 to 10, December 2026](../images/2026-12-sds-page-result-gel.jpg)
