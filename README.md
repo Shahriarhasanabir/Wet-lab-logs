@@ -13,6 +13,10 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Bacteriophage isolation and plaque assay](entries/bacteriophage-isolation-plaque-assay.md) - hands-on practical work, wastewater sample, Kushtia
 - [Fungal culture on PDA, endophytic fungus](entries/2026-12-fungal-culture-pda.md) - 16 December 2026
 
+## Animal work
+
+- [Mouse handling, feeding and dissection observation](entries/mouse-handling-dissection-observation.md) - November to December 2026
+
 ## Nanogel work
 
 Entries will be added here as the work is documented.
