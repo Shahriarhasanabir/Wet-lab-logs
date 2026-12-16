@@ -2,7 +2,7 @@
 
 12 to 14 December 2026
 
-Before this, we had also tried SDS-PAGE on insulin in another lab, under Najmul sir. That one did not work well, so this practical was my second attempt at the technique.
+Before this, we had also tried SDS-PAGE on insulin in another lab, under Najmul sir. That one did not work well. Insulin is quite small, about 5.8 kilodaltons, so on a normal SDS-PAGE gel it is hard to screen properly, it runs too close to the dye front and can run off the gel. A higher percentage or tricine gel is needed for a protein that small. So this practical was my second attempt at the technique.
 
 Our teacher first took the full workflow in class on 12 December, from sample collection all the way to immunoassay. The practical itself ran over the next two days. My sample was packet milk, not fresh cow milk as I first wrote in my note.
 
