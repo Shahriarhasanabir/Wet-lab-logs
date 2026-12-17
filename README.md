@@ -36,7 +36,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 
 ## Nanogel work
 
-Entries will be added here as the work is documented.
+- [Genipin-crosslinked chitosan nanogel](entries/genipin-crosslinked-chitosan-nanogel.md) - November to December 2026
 
 ## How this log is kept
 
