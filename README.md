@@ -23,6 +23,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 ## Molecular work
 
 - [DNA isolation and PCR](entries/pcr-thermal-cycler.md) - 17 October 2025, under Dr. Minnatul Karim sir
+- [Agarose gel electrophoresis](entries/agarose-gel-electrophoresis.md)
 
 ## Analytical work
 
