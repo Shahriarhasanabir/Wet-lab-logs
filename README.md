@@ -28,6 +28,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Observation of cell mitosis in light microscopy](entries/mitosis-light-microscopy.md) - February 2024
 - [Observation and identification of blood cells](entries/blood-cell-observation-identification.md) - December 2024
 - [Probiotic assessment from dairy samples](entries/probiotic-assessment-dairy-samples.md)
+- [Determination of active ingredient in paracetamol tablet](entries/paracetamol-tablet-uv-vis-assay.md) - September 2026
 
 ## Analytical work
 
