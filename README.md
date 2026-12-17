@@ -30,6 +30,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Probiotic assessment from dairy samples](entries/probiotic-assessment-dairy-samples.md)
 - [Determination of active ingredient in paracetamol tablet](entries/paracetamol-tablet-uv-vis-assay.md) - September 2026
 - [DPPH antioxidant test](entries/dpph-antioxidant-test.md) - October 2026
+- [Isolation and screening of dye-degrading bacteria from textile effluents](entries/dye-degrading-bacteria-textile-effluent.md) - August 2026
 
 ## Analytical work
 
