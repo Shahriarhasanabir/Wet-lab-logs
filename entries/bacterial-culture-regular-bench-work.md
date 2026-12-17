@@ -13,3 +13,29 @@ We have a rule that one supervisor's student can't work for another, so I can't 
 In my lab, when the autoclave gets stuck due to pressure, I fix that by releasing it.
 
 Different kinds of culture techniques: slab, pour, DLA, streak via inoculating loop or cotton bud, spread using glass spreader or cotton bud. Use of vertical and horizontal laminar air flow machine, aseptic techniques, using alcohol to first disinfect my hands properly, GLP, standard operating protocols, and many more.
+
+## Photos
+
+![Culture plates at 10^-6 dilution, December 2026](../images/bacterial-culture-plates-dec-2026.jpg)
+
+Culture plates, S2, S5 and S7 at 10^-6 dilution, 2 December 2026.
+
+![Nutrient Agar, HiMedia](../images/nutrient-agar-himedia.jpg)
+
+Nutrient Agar, HiMedia, 28.0 grams in 1000 ml distilled water, autoclaved at 121 degrees for 15 minutes.
+
+![Electronic precision balance](../images/precision-balance-weighing.jpg)
+
+Weighing on the electronic precision balance, June 2026.
+
+![Table top centrifuge](../images/table-top-centrifuge.jpg)
+
+Table top centrifuge, July 2026.
+
+![Lab bench with microscope and incubator](../images/lab-bench-microscope-incubator.jpg)
+
+Lab bench, microscope, shaker and incubator, May 2026.
+
+![Vertical and horizontal laminar air flow](../images/laminar-air-flow-vertical-horizontal.jpg)
+
+Vertical and horizontal laminar air flow machines, May 2026.
