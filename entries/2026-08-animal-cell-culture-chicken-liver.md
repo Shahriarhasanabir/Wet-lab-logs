@@ -31,3 +31,19 @@ The cells did grow up to some level. I stayed for phase contrast microscopy to i
 ![Plate G-1+2 dated 2 August 2026](../images/cell-culture-plate-g1-g2.jpg)
 
 ![Phase contrast microscopy of the cells, 100 micrometre scale bar, August 2026](../images/cell-culture-phase-contrast.jpg)
+
+![DMEM High Glucose, Roth](../images/cell-culture-dmem-high-glucose.jpg)
+
+ROTI Cell DMEM High Glucose, ready-to-use, sterile, with glutamine and pyruvate, 500 ml.
+
+![Collagenase from Clostridium histolyticum, Sigma](../images/cell-culture-collagenase-sigma.jpg)
+
+Collagenase from Clostridium histolyticum, Sigma, used for enzymatic dissociation. The flowchart behind it shows the workflow: liver, sterile washing, mincing, enzymatic dissociation, low-speed centrifugation, viability assessment, microscopy.
+
+![Collagenase label, activity details](../images/cell-culture-collagenase-label.jpg)
+
+Collagenase label, activity 0.5 to 5.0 FALGPA units per mg solid.
+
+![Sample kept on ice](../images/cell-culture-ice-bucket.jpg)
+
+Sample kept on ice, foil covered.
