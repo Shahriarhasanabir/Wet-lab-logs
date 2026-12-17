@@ -6,6 +6,8 @@ We took clean glass slides and coverslips. We placed a small drop of blood on th
 
 After that, we placed the slide on the microscope stage. We observed first at low magnification to find the cells properly, then we went to higher magnification to see them clearly. We identified the blood cells by their shape, size and central pallor.
 
+We also observed under phase contrast microscopy.
+
 ## Photos
 
 ![Blood cells under microscope](../images/blood-cells-microscope-1.jpg)
