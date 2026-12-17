@@ -2,7 +2,7 @@
 
 Observation of cell mitosis in light microscopy.
 
-I used to maintain microscope from my school lab, and college life, so I had previous experience in light microscope. I helped the class along with sir at that time, around 2024 February, to help others. We did multiple tests back the
+I used to maintain microscope from my school lab, and college life, so I had previous experience in light microscope. I helped the class along with sir at that time, around 2024 February, to help others. We did multiple tests back then.
 
 ## Photos
 
