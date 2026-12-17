@@ -1,6 +1,6 @@
 # Agarose gel electrophoresis
 
-Agarose gel electrophoresis, gel viewed in transilluminator. The ladder lane shows the band pattern clearly, and the sample lanes show bands at a similar position.
+I did DNA extraction and isolation, then PCR, then visualised with agarose gel electrophoresis at 100 V, gel viewed in transilluminator. The ladder lane shows the band pattern clearly, and the sample lanes show bands at a similar position.
 
 ## Photo
 
