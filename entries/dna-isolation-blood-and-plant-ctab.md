@@ -1,6 +1,6 @@
 # DNA isolation, blood sample and plant leaf CTAB method
 
-I used blood sample for DNA isolation in one experiment, and plant leaf for CTAB method for another experiment. We did CTAB in 3rd semester in our practical lab course.
+I used blood sample for DNA isolation in one experiment, around 2024, and plant leaf for CTAB method for another experiment. CTAB is more recent, we did it around 2024, 2025 and 2026, in 3 different semesters in our practical lab course, starting from 3rd semester.
 
 ## Photos
 
