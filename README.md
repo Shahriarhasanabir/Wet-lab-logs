@@ -20,6 +20,10 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Mouse handling, feeding and dissection observation](entries/mouse-handling-dissection-observation.md) - November to December 2026
 - [Animal cell culture, chicken liver cells](entries/2026-08-animal-cell-culture-chicken-liver.md) - August 2026
 
+## Molecular work
+
+- [PCR, thermal cycler](entries/pcr-thermal-cycler.md) - 17 October 2025, under Dr. Minnatul Karim sir
+
 ## Analytical work
 
 - [UV spectrophotometry and pH measurement](entries/uv-spectrophotometry-and-ph-measurement.md) - October to November 2025
