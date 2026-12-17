@@ -43,3 +43,14 @@ Spot assay plate. The clear zones are where the phage lysed the bacterial lawn.
 ![Plaque plate with individual plaques](../images/phage-plaque-plate.jpg)
 
 Plaque plate. Individual plaques are visible across the lawn.
+
+
+LSB, lauryl sulphate broth, was used for bacteriophage work.
+
+![Lauryl sulphate broth, LSB](../images/lauryl-sulphate-broth-lsb.jpg)
+
+Lauryl sulphate broth, lauryl tryptose broth, August 2026.
+
+![Lauryl sulphate broth instructions](../images/lauryl-sulphate-broth-instructions.jpg)
+
+LSB ingredients and instructions, 35.60 grams in 1000 ml distilled water, autoclave 121 degrees for 15 minutes, August 2026.
