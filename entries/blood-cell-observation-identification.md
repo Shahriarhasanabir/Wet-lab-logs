@@ -17,3 +17,11 @@ Blood cells under microscope.
 ![Blood cells under microscope](../images/blood-cells-microscope-2.jpg)
 
 Blood cells under microscope.
+
+![Phase contrast microscopy, EVOS](../images/phase-contrast-evos-1.jpg)
+
+Phase contrast microscopy, EVOS, transmitted light, 40x objective, April 2026.
+
+![Phase contrast microscopy, EVOS FL](../images/phase-contrast-evos-fl.jpg)
+
+EVOS FL microscope, GFP channel, May 2026.
