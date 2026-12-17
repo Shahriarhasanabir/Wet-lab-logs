@@ -47,3 +47,7 @@ I do not have the gel-doc photos right now. From this experience I learned how t
 ![Vilber BIO-PRINT gel-doc, 15 December 2026](../images/gel-doc-vilber-bio-print.jpg)
 
 ![Stained SDS-PAGE gel kept in a plastic bag, December 2026](../images/sds-page-stained-gel.jpg)
+
+The hardest thing in SDS-PAGE is getting the gel out of the chamber.
+
+Another thing I learned is, in two different machines, even with the same expertise, the same process of running gel can be experienced differently. The second one we ran in a completely different setup, it was way harder to put protein in the comb, maintain it, and not break it.
