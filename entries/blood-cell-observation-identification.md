@@ -1,13 +1,10 @@
 # December 2024, observation and identification of blood cells
 
-1. Clean glass slide and coverslip taken.
-2. Small drop of blood placed on the slide.
-3. Blood smear made with the edge of another slide.
-4. Smear air dried.
-5. Coverslip placed carefully, avoiding air bubbles.
-6. Slide placed on microscope stage.
-7. Observed first at low magnification, then at higher magnification.
-8. Blood cells identified by shape, size and central pallor.
+We collected blood from our batch mates and me, who volunteered in University medical. Then we brought the samples to the lab and started preparing the slides.
+
+We took clean glass slides and coverslips. We placed a small drop of blood on the slide, and we made the blood smear with the edge of another slide. We let the smear air dry, then we placed the coverslip carefully so that no air bubble stayed inside.
+
+After that, we placed the slide on the microscope stage. We observed first at low magnification to find the cells properly, then we went to higher magnification to see them clearly. We identified the blood cells by their shape, size and central pallor.
 
 ## Photos
 
