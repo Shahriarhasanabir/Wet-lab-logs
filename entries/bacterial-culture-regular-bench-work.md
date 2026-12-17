@@ -12,4 +12,4 @@ We have a rule that one supervisor's student can't work for another, so I can't 
 
 In my lab, when the autoclave gets stuck due to pressure, I fix that by releasing it.
 
-Different kinds of culture techniques: slab, pour, DLA, streak via inoculating loop or cotton bud, spread using glass spreader or cotton bud. Use of vertical and horizontal laminar air flow machine, aseptic techniques, using alcohol to first disinfect my hands properly, GLP, standard operating protocols, etc.
+Different kinds of culture techniques: slab, pour, DLA, streak via inoculating loop or cotton bud, spread using glass spreader or cotton bud. Use of vertical and horizontal laminar air flow machine, aseptic techniques, using alcohol to first disinfect my hands properly, GLP, standard operating protocols, and many more.
