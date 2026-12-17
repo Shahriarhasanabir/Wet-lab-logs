@@ -26,6 +26,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Agarose gel electrophoresis](entries/agarose-gel-electrophoresis.md)
 - [DNA isolation, blood sample and plant leaf CTAB method](entries/dna-isolation-blood-and-plant-ctab.md)
 - [Observation of cell mitosis in light microscopy](entries/mitosis-light-microscopy.md) - February 2024
+- [Observation and identification of blood cells](entries/blood-cell-observation-identification.md) - December 2024
 
 ## Analytical work
 
