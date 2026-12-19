@@ -19,6 +19,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 ## Plant work
 
 - [Microscopic visualisation of stomata, first year practical](entries/2023-06-stomata-microscopy-practical.md) - 18 to 19 June 2023
+- [Microscopic observation of hibiscus flower structure, first year practical](entries/2023-06-hibiscus-flower-microscopy-practical.md) - 17 to 18 June 2023
 
 ## Animal work
 
