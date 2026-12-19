@@ -6,7 +6,7 @@ Today Dr. Jahangir Alam, PI of the Molecular Biology Lab, Islamic University, an
 
 RNA was already extracted, and we started from there. Jakia apu, PhD fellow, was assigned to teach us the steps of cDNA synthesis.
 
-Then Hasan bhai showed us how to use the qRT-PCR machine, the Analytik Jena qTOWER³ G, and its qPCRsoft 4 software. He explained why a sequence-specific dye is better than a non-specific dye, what his project on this topic was, what Ct is, and that a comparatively lower Ct shows DNA synthesis crossing the threshold earlier. He also showed the RT-PCR graphs, how to use them and download the figure, the threshold, we use 15 and count below it as noise, and why one peak is better than many peaks.
+Then Hasan bhai showed us how to use the qRT-PCR machine, the Analytik Jena qTOWER³ G, and its qPCRsoft 4 software, with version 5 currently available. He explained why a sequence-specific dye is better than a non-specific dye, what his project on this topic was, what Ct is, and that a comparatively lower Ct shows DNA synthesis crossing the threshold earlier. He also showed the RT-PCR graphs, how to use them and download the figure, the threshold, we use 15 and count below it as noise, and why one peak is better than many peaks.
 
 Today was a short visualization of the whole process. The lab will continue over the next few days, hands-on, and we start working from tomorrow.
 
