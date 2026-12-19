@@ -11,6 +11,10 @@ Then Hasan bhai showed us how to use the qRT-PCR machine, the Analytik Jena qTOW
 
 Today was a short visualization of the whole process. The lab will continue over the next few days, hands-on, and we start working from tomorrow.
 
+## What I learned
+
+RNA is unstable at room temperature, so it has to be handled carefully and kept cold. Primers are produced in smaller amounts, because making them in bulk would waste them. A sequence-specific dye is better than a non-specific dye. Ct is the cycle where the signal crosses the threshold, and a comparatively lower Ct means the DNA synthesis crossed earlier. We use 15 as the threshold and count below it as noise. One melting peak is better than many peaks, because one peak means one clean product. I also learned how to read the RT-PCR graphs and download the figure from qPCRsoft.
+
 ## Photos
 
 ![qPCR reaction setup in the biosafety cabinet](../images/qrtpcr-setup-biosafety-cabinet-dec-2026.jpg)
