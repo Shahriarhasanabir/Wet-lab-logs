@@ -12,6 +12,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 ## Protein work
 
 - [SDS-PAGE, packet milk sample](entries/2026-12-sds-page-packet-milk.md) - 12 to 14 December 2026
+- [Lowry protein determination, BSA standard curve](entries/2025-09-lowry-protein-determination.md) - August to November 2025
 
 ## Microbiology
 
@@ -43,6 +44,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Blood cells under the phase contrast microscope](entries/2025-05-blood-cells-phase-contrast-microscopy.md) - 18 May 2025
 - [Blood grouping, ABO and Rh typing](entries/2025-10-blood-grouping.md) - 29 October 2025
 - [Blood clotting and anticoagulant practical](entries/2025-10-blood-clotting-anticoagulant-practical.md) - 29 October 2025
+- [EVOS FL fluorescence microscopy](entries/2026-04-evos-fl-fluorescence-microscopy.md) - 29 April to 2 May 2026
 
 ## Molecular work
 
@@ -75,6 +77,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 
 - [Pharmacy survey on antibiotic knowledge and sales](entries/2026-12-pharmacy-survey-antibiotic-knowledge-sales.md) - 18 December 2026
 - [Digitising a community child health survey system](entries/2024-digitising-community-child-health-survey.md) - 2024
+- [Hospital sample collection, field work](entries/hospital-sample-collection-field-work.md)
 
 ## How this log is kept
 
