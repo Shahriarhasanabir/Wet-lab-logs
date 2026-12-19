@@ -41,6 +41,8 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Animal cell culture, chicken liver cells](entries/2026-08-animal-cell-culture-chicken-liver.md) - August 2026
 - [Histology slides, stained tissue sections under the microscope](entries/histology-stained-tissue-sections-microscope.md) - first and second year practical period
 - [Blood cells under the phase contrast microscope](entries/2025-05-blood-cells-phase-contrast-microscopy.md) - 18 May 2025
+- [Blood grouping, ABO and Rh typing](entries/2025-10-blood-grouping.md) - 29 October 2025
+- [Blood clotting and anticoagulant practical](entries/2025-10-blood-clotting-anticoagulant-practical.md) - 29 October 2025
 
 ## Molecular work
 
