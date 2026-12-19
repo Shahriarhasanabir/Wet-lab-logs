@@ -24,6 +24,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Streaking notes, continuous and quadrant streak](entries/2023-07-streaking-notes.md) - 5 July 2023
 - [Biochemical assays, urea, citrate and MR-VP](entries/2024-09-biochemical-assays.md) - September 2024
 - [Fungal microscopy, sporangia and conidia](entries/2024-10-fungal-microscopy.md) - 2 October 2024
+- [Gram staining](entries/2024-11-gram-staining.md) - 18 November 2024
 
 ## Plant work
 
@@ -32,6 +33,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Plant anatomy, root and stem transverse sections](entries/2023-06-plant-anatomy-root-stem-sections.md) - 18 June 2023
 - [Leaf venation, peepal leaf against the light](entries/peepal-leaf-venation.md)
 - [Chlorophyll extraction from leaf](entries/2024-01-chlorophyll-extraction.md) - 28 January 2024
+- [Mitosis in root tip cells](entries/2024-11-mitosis-root-tip-cells.md) - 18 November 2024
 
 ## Animal work
 
