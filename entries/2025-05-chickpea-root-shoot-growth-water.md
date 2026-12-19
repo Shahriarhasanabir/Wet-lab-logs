@@ -1,0 +1,9 @@
+## Chickpea root and shoot growth in water
+
+May 2025. We kept chickpea, ছোলা, seeds in water and watched them germinate. The seed took up water and swelled, the radicle came out first and grew down as the young root, and then the plumule came up as the young shoot.
+
+It was a simple observation practical, water only, no soil. Watching the same seed over days made the order of germination clear, root first to anchor and take up water, shoot after, growing up toward light.
+
+## What I learned
+
+Germination has an order. The radicle emerges first because the seedling needs water and anchorage before it can support a shoot. The shoot then grows toward light so the first leaves can start photosynthesis. Even in plain water, the seed carries enough stored food in its cotyledons to start both.
