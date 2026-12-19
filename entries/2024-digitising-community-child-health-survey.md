@@ -17,3 +17,7 @@ I learned this digitisation work while working as Documentation Officer in IAAS 
 ![Google Form sharing, owner and editor access](../images/child-health-survey-form-sharing-2024.jpg)
 
 Google Form sharing, owner and editor access. Email addresses are covered.
+
+![The digitised Google Form, title and first section.](../images/child-health-survey-form-2024.png)
+
+The digitised Google Form, title and first section.
