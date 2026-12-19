@@ -42,6 +42,10 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 
 - [Genipin-crosslinked chitosan nanogel](entries/genipin-crosslinked-chitosan-nanogel.md) - November to December 2026
 
+## Field work
+
+- [Pharmacy survey on antibiotic knowledge and sales](entries/2026-12-pharmacy-survey-antibiotic-knowledge-sales.md) - 18 December 2026
+
 ## How this log is kept
 
 Each piece of work gets its own entry, with its own photos. Method steps are written plainly, and if a step was skipped, the entry says so. I would rather have an honest log than a polished one.
