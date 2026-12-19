@@ -1,0 +1,25 @@
+# RNA to cDNA to qRT-PCR class, Molecular Biology Lab
+
+19 December 2026
+
+Today Dr. Jahangir Alam, PI of the Molecular Biology Lab, Islamic University, and Lecturer in the Department of Biotechnology and Genetic Engineering, took the class on the whole mechanism of how his lab does RNA to cDNA, then agarose gel electrophoresis, PCR, and qRT-PCR. He is a direct student of Yoshinori Ohsumi, Nobel laureate.
+
+RNA was already extracted, and we started from there. Jakia apu, PhD fellow, was assigned to teach us the steps of cDNA synthesis.
+
+Then Hasan bhai showed us how to use the qRT-PCR machine, the qTOWER G, and the software with it. He explained why a sequence-specific dye is better than a non-specific dye, what his project on this topic was, what Ct is, and that a comparatively lower Ct shows DNA synthesis crossing the threshold earlier. He also showed the RT-PCR graphs, how to use them and download the figure, the threshold, we use 15 and count below it as noise, and why one peak is better than many peaks.
+
+Today was a short visualization of the whole process. The lab will continue over the next few days, hands-on, and we start working from tomorrow.
+
+## Photos
+
+![qPCR reaction setup in the biosafety cabinet](../images/qrtpcr-setup-biosafety-cabinet-dec-2026.jpg)
+
+qPCR reaction setup in the biosafety cabinet, 19 December 2026.
+
+![At the laptop beside the qTOWER G real-time PCR instrument during software setup](../images/qrtpcr-qtower-g-software-setup-dec-2026.jpg)
+
+At the laptop beside the qTOWER G real-time PCR instrument during software setup.
+
+![With the qTOWER G real-time PCR instrument](../images/qrtpcr-qtower-g-instrument-dec-2026.jpg)
+
+With the qTOWER G real-time PCR instrument, 19 December 2026.

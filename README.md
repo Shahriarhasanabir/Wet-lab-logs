@@ -23,6 +23,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 
 ## Molecular work
 
+- [RNA to cDNA to qRT-PCR class, Molecular Biology Lab](entries/2026-12-rna-cdna-qrtpcr-class.md) - 19 December 2026
 - [DNA isolation and PCR](entries/pcr-thermal-cycler.md) - 17 October 2025, under Dr. Minnatul Karim sir
 - [Agarose gel electrophoresis](entries/agarose-gel-electrophoresis.md)
 - [DNA isolation, blood sample and plant leaf CTAB method](entries/dna-isolation-blood-and-plant-ctab.md)
