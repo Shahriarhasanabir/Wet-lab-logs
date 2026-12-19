@@ -46,6 +46,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [RNA to cDNA to qRT-PCR class, Molecular Biology Lab](entries/2026-12-rna-cdna-qrtpcr-class.md) - 19 December 2026
 - [DNA isolation and PCR](entries/pcr-thermal-cycler.md) - 17 October 2025, under Dr. Minnatul Karim sir
 - [Agarose gel electrophoresis](entries/agarose-gel-electrophoresis.md)
+- [Agarose gel electrophoresis, UV visualisation](entries/agarose-gel-uv-visualisation.md)
 - [DNA isolation, blood sample and plant leaf CTAB method](entries/dna-isolation-blood-and-plant-ctab.md)
 - [Observation of cell mitosis in light microscopy](entries/mitosis-light-microscopy.md) - February 2024
 - [Observation and identification of blood cells](entries/blood-cell-observation-identification.md) - December 2024
@@ -60,6 +61,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Titration practical, first year](entries/2023-05-titration-practical.md) - 21 May 2023
 - [Aspirin and oil of wintergreen production practical](entries/2024-09-aspirin-oil-of-wintergreen-production.md) - 15 to 17 September 2024
 - [Colorimetric estimation with a standard curve](entries/2024-10-colorimetric-standard-curve.md) - 7 October 2024
+- [BOD water sample practical](entries/2025-01-bod-water-sample-practical.md) - 3 January 2025
 
 ## Nanogel work
 
