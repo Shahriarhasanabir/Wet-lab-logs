@@ -65,6 +65,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Aspirin and oil of wintergreen production practical](entries/2024-09-aspirin-oil-of-wintergreen-production.md) - 15 to 17 September 2024
 - [Colorimetric estimation with a standard curve](entries/2024-10-colorimetric-standard-curve.md) - 7 October 2024
 - [BOD water sample practical](entries/2025-01-bod-water-sample-practical.md) - 3 January 2025
+- [Biochemistry lab, semester lab exam room](entries/2025-05-biochemistry-lab.md) - 24 May 2025
 
 ## Nanogel work
 
