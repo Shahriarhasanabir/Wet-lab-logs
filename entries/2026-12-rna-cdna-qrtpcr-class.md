@@ -2,7 +2,7 @@
 
 19 December 2026
 
-Today Dr. Jahangir Alam, PI of the Molecular Biology Lab, Islamic University, and Lecturer in the Department of Biotechnology and Genetic Engineering, took the class on the whole mechanism of how his lab does RNA to cDNA, then agarose gel electrophoresis, PCR, and qRT-PCR. He is a direct student of Yoshinori Ohsumi, Nobel laureate.
+Today Dr. Jahangir Alam, PI of the Molecular Biology Lab, Islamic University, and Associate Professor in the Department of Biotechnology and Genetic Engineering, took the class on the whole mechanism of how his lab does RNA to cDNA, then agarose gel electrophoresis, PCR, and qRT-PCR. He is a direct student of Yoshinori Ohsumi, Nobel laureate.
 
 RNA was already extracted, and we started from there. Jakia apu, PhD fellow, was assigned to teach us the steps of cDNA synthesis.
 
