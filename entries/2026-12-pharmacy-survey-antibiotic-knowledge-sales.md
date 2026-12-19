@@ -13,3 +13,13 @@ I covered Horinarayanpur, Shekpara and Madhupur, beside Islamic University. No p
 ## What I learned
 
 I was surprised that all three pharmacies I surveyed were well aware of the laws and regulations and the use of antibiotics. I had thought otherwise, and this went against my traditional view. Field data can correct what I assume before going out.
+
+## Photos
+
+![Pharmacy location list summary](../images/pharmacy-survey-list-summary-dec-2026.png)
+
+Summary of the pharmacy location list I prepared for the batch, 152 listings across Kushtia and Jhenaidah.
+
+![Sample from the pharmacy location list](../images/pharmacy-survey-list-sample-dec-2026.png)
+
+Sample from the pharmacy location list, first 10 of 152. Phone numbers are left out.
