@@ -4,6 +4,11 @@ Bench notes from my work in biotechnology, documented honestly, photos included.
 
 I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Genetic Engineering at Islamic University, Kushtia, Bangladesh. This log records what I actually did at the bench, what worked, what was skipped, and what I would do differently next time.
 
+## Early lab work
+
+- [College biology lab, human skeleton model](entries/2021-09-college-biology-lab.md) - 23 September 2021
+- [Microscope practical, first year](entries/2023-06-microscope-practical.md) - 8 June 2023
+
 ## Protein work
 
 - [SDS-PAGE, packet milk sample](entries/2026-12-sds-page-packet-milk.md) - 12 to 14 December 2026
@@ -15,16 +20,22 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Gut sample collection and bacterial culture](entries/2025-11-gut-sample-collection-amr-isolation.md) - 7 November 2025, Kushtia 250-bed General Hospital
 - [Bacterial culture, regular bench work](entries/bacterial-culture-regular-bench-work.md) - January to December 2026
 - [First hands-on plating in the practical lab](entries/2024-09-first-hands-on-plating.md) - 22 September 2024
+- [Basic microbiology session with Abu Reza bhai](entries/2023-basic-microbiology-session-abu-reza.md) - first year, 2023
+- [Streaking notes, continuous and quadrant streak](entries/2023-07-streaking-notes.md) - 5 July 2023
 
 ## Plant work
 
 - [Microscopic visualisation of stomata, first year practical](entries/2023-06-stomata-microscopy-practical.md) - 18 to 19 June 2023
 - [Microscopic observation of hibiscus flower structure, first year practical](entries/2023-06-hibiscus-flower-microscopy-practical.md) - 17 to 18 June 2023
+- [Plant anatomy, root and stem transverse sections](entries/2023-06-plant-anatomy-root-stem-sections.md) - 18 June 2023
+- [Leaf venation, peepal leaf against the light](entries/peepal-leaf-venation.md)
+- [Chlorophyll extraction from leaf](entries/2024-01-chlorophyll-extraction.md) - 28 January 2024
 
 ## Animal work
 
 - [Mouse handling, feeding and dissection observation](entries/mouse-handling-dissection-observation.md) - November to December 2026
 - [Animal cell culture, chicken liver cells](entries/2026-08-animal-cell-culture-chicken-liver.md) - August 2026
+- [Histology slides, stained tissue sections under the microscope](entries/histology-stained-tissue-sections-microscope.md) - first and second year practical period
 
 ## Molecular work
 
@@ -42,6 +53,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 ## Analytical work
 
 - [UV spectrophotometry and pH measurement](entries/uv-spectrophotometry-and-ph-measurement.md) - October to November 2025
+- [Titration practical, first year](entries/2023-05-titration-practical.md) - 21 May 2023
 
 ## Nanogel work
 
