@@ -22,6 +22,8 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [First hands-on plating in the practical lab](entries/2024-09-first-hands-on-plating.md) - 22 September 2024
 - [Basic microbiology session with Abu Reza bhai](entries/2023-basic-microbiology-session-abu-reza.md) - first year, 2023
 - [Streaking notes, continuous and quadrant streak](entries/2023-07-streaking-notes.md) - 5 July 2023
+- [Biochemical assays, urea, citrate and MR-VP](entries/2024-09-biochemical-assays.md) - September 2024
+- [Fungal microscopy, sporangia and conidia](entries/2024-10-fungal-microscopy.md) - 2 October 2024
 
 ## Plant work
 
@@ -54,6 +56,8 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 
 - [UV spectrophotometry and pH measurement](entries/uv-spectrophotometry-and-ph-measurement.md) - October to November 2025
 - [Titration practical, first year](entries/2023-05-titration-practical.md) - 21 May 2023
+- [Aspirin and oil of wintergreen production practical](entries/2024-09-aspirin-oil-of-wintergreen-production.md) - 15 to 17 September 2024
+- [Colorimetric estimation with a standard curve](entries/2024-10-colorimetric-standard-curve.md) - 7 October 2024
 
 ## Nanogel work
 
