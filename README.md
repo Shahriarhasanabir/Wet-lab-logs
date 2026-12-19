@@ -33,7 +33,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Plant anatomy, root and stem transverse sections](entries/2023-06-plant-anatomy-root-stem-sections.md) - 18 June 2023
 - [Leaf venation, peepal leaf against the light](entries/peepal-leaf-venation.md)
 - [Chlorophyll extraction from leaf](entries/2024-01-chlorophyll-extraction.md) - 28 January 2024
-- [Mitosis in root tip cells](entries/2024-11-mitosis-root-tip-cells.md) - 18 November 2024
+- [Mitosis in root tip cells](entries/2024-11-mitosis-root-tip-cells.md) - 18 to 19 November 2024
 
 ## Animal work
 
