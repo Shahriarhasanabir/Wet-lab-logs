@@ -45,6 +45,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 ## Field work
 
 - [Pharmacy survey on antibiotic knowledge and sales](entries/2026-12-pharmacy-survey-antibiotic-knowledge-sales.md) - 18 December 2026
+- [Digitising a community child health survey system](entries/2024-digitising-community-child-health-survey.md) - 2024
 
 ## How this log is kept
 
