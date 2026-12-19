@@ -11,3 +11,9 @@ My name is listed among the interviewers in the form.
 ## What I learned
 
 I learned this digitisation work while working as Documentation Officer in IAAS Bangladesh IU. Turning an analogue survey into a structured digital form means keeping every section and question in order, so field data comes back clean and usable instead of scattered on paper.
+
+## Photos
+
+![Google Form sharing, owner and editor access](../images/child-health-survey-form-sharing-2024.jpg)
+
+Google Form sharing, owner and editor access. Email addresses are covered.
