@@ -26,6 +26,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Biochemical assays, urea, citrate and MR-VP](entries/2024-09-biochemical-assays.md) - September 2024
 - [Fungal microscopy, sporangia and conidia](entries/2024-10-fungal-microscopy.md) - 2 October 2024
 - [Gram staining](entries/2024-11-gram-staining.md) - 18 November 2024
+- [Pond water microscopy](entries/2025-05-pond-water-microscopy.md) - May 2025
 
 ## Plant work
 
