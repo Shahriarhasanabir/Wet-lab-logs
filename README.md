@@ -16,6 +16,10 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 - [Bacterial culture, regular bench work](entries/bacterial-culture-regular-bench-work.md) - January to December 2026
 - [First hands-on plating in the practical lab](entries/2024-09-first-hands-on-plating.md) - 22 September 2024
 
+## Plant work
+
+- [Microscopic visualisation of stomata, first year practical](entries/2023-06-stomata-microscopy-practical.md) - 18 to 19 June 2023
+
 ## Animal work
 
 - [Mouse handling, feeding and dissection observation](entries/mouse-handling-dissection-observation.md) - November to December 2026
