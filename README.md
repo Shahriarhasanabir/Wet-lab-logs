@@ -16,6 +16,7 @@ I am Shahriar Hasan Abir, a final-year Honours student in Biotechnology and Gene
 
 ## Microbiology
 
+- [Crystal violet assay for biofilm production](entries/2026-12-crystal-violet-biofilm-assay.md) - 20 December 2026
 - [Bacteriophage isolation and plaque assay](entries/bacteriophage-isolation-plaque-assay.md) - hands-on practical work, wastewater sample, Kushtia
 - [Fungal culture on PDA, endophytic fungus](entries/2026-12-fungal-culture-pda.md) - 16 December 2026
 - [Gut sample collection and bacterial culture](entries/2025-11-gut-sample-collection-amr-isolation.md) - 7 November 2025, Kushtia 250-bed General Hospital
