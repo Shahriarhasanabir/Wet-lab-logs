@@ -7,3 +7,9 @@ It was a simple observation practical, water only, no soil. Watching the same se
 ## What I learned
 
 Germination has an order. The radicle emerges first because the seedling needs water and anchorage before it can support a shoot. The shoot then grows toward light so the first leaves can start photosynthesis. Even in plain water, the seed carries enough stored food in its cotyledons to start both.
+
+## Photos
+
+![Chickpea seedlings growing in water, roots below and shoots above.](../images/chickpea-seedlings-water-cups.jpg)
+
+*Chickpea seedlings growing in water, roots below and shoots above.*
