@@ -2,7 +2,7 @@
 
 May 2025. We kept chickpea, ছোলা, seeds in water and watched them germinate. The seed took up water and swelled, the radicle came out first and grew down as the young root, and then the plumule came up as the young shoot.
 
-It was a simple observation practical, water only, no soil. Watching the same seed over days made the order of germination clear, root first to anchor and take up water, shoot after, growing up toward light.
+It was a simple observation practical. After the root and shoot had grown in water, we grew them in soil until they were about half a foot tall and identified the parts. Watching the same seed over days made the order of germination clear, root first to anchor and take up water, shoot after, growing up toward light.
 
 ## What I learned
 
