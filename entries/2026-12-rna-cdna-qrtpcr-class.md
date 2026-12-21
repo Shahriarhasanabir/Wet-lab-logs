@@ -79,3 +79,8 @@ Side view of the Applied Biosystems VeritiPro thermal cycler, 20 December 2026.
 ![Applied Biosystems VeritiPro basic PCR Taq run on 21 December 2026](../images/veritipro-basic-pcr-taq-dec-21-2026.jpg)
 
 Applied Biosystems VeritiPro basic PCR (Taq) run, 21 December 2026. Run ID `2026_12_21_114830`.
+
+## Documents
+
+- [Lab note: RNA, cDNA, PCR and qRT-PCR](../docs/lab-note-rna-cdna-pcr-qrtpcr.pdf)
+- [qRT-PCR protocol](../docs/qrtpcr-protocol.pdf)
