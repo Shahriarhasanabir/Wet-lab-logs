@@ -4,7 +4,7 @@
 
 Today Dr. Jahangir Alam, PI of the Molecular Biology Lab, Islamic University, and Associate Professor in the Department of Biotechnology and Genetic Engineering, took the class on the whole mechanism of how his lab does RNA to cDNA, then agarose gel electrophoresis, PCR, and qRT-PCR. He is a direct lab student of Yoshinori Ohsumi, Nobel laureate in Autophagy.
 
-RNA was already extracted, and we started from there. Jakia apu, PhD fellow, was assigned to teach us the steps of cDNA synthesis. She showed how the steps works, what is the correct way of this whole step.
+The first step of the full workflow was culturing the yeast in YPD medium and collecting the cells in the mid-log phase, before RNA extraction. In the class, RNA was already extracted, and we started from there. Jakia apu, PhD fellow, was assigned to teach us the steps of cDNA synthesis. She showed how the steps works, what is the correct way of this whole step.
 Note: She mentioned we don't need to vortex the RNA in rough, we can mix them using pipetting or soft vortex.
 
 Then Hasan bhai showed us how to use the qRT-PCR machine, the Analytik Jena qTOWER³ G, and its qPCRsoft 4 software, with version 5 currently available. He explained why a sequence-specific dye is better than a non-specific dye, what his project on this topic was, what Ct is, and that a comparatively lower Ct shows DNA synthesis crossing the threshold earlier. He also showed the RT-PCR graphs, how to use them and download the figure, the threshold, we use 15 and count below it as noise, and why one peak is better than many peaks.
@@ -13,7 +13,7 @@ Today was a short visualization of the whole process. The lab will continue over
 
 ## 20 December 2026: cDNA synthesis and the sequence of steps
 
-The steps ran in this order:
+The hands-on steps that day ran in this order:
 
 1. First, cDNA synthesis in the Applied Biosystems VeritiPro 96-well thermal cycler at 42.0°C. The run was from 12:36 to 1:33 on 20 December 2026.
 2. Second, regular thermal PCR.
