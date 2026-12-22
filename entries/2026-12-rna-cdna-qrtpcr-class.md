@@ -83,4 +83,5 @@ Applied Biosystems VeritiPro basic PCR (Taq) run, 21 December 2026. Run ID `2026
 ## Documents
 
 - [Lab note: RNA, cDNA, PCR and qRT-PCR](../docs/lab-note-rna-cdna-pcr-qrtpcr.pdf)
+- [Updated corrected lab note](../docs/lab-note-corrected.pdf)
 - [qRT-PCR protocol](../docs/qrtpcr-protocol.pdf)
