@@ -44,7 +44,7 @@ The next day, 15 December, I observed how to use the gel-doc and helped optimise
 
 At first the photos were bad. I told him the reason might be lack of blue or purple light in the light source. The settings were around 138 milliseconds exposure, zoom 4, and the focus was adjusted to around 520 until the bands were visible. I asked him to try changing the colour formation and system, and that came back beautifully, the bands were visible in a better formation, black and white.
 
-I do not have the gel-doc photos right now. From this experience I learned how to use the gel-doc machine, and I can operate it by myself.
+From this experience I learned how to use the gel-doc machine, and I can operate it by myself.
 
 ![Vilber BIO-PRINT gel-doc, 15 December 2026](../images/gel-doc-vilber-bio-print.jpg)
 
@@ -53,3 +53,15 @@ I do not have the gel-doc photos right now. From this experience I learned how t
 The hardest thing in SDS-PAGE is getting the gel out of the chamber.
 
 Another thing I learned is, in two different machines, even with the same expertise, the same process of running gel can be experienced differently. The second one we ran in a completely different setup, it was way harder to put protein in the comb, maintain it, and not break it.
+
+## Gel-doc figures
+
+Added 23 December 2026. These are the gel-doc figures from that work.
+
+![SDS-PAGE gel-doc figure 1](../images/sds-page-gel-doc-1.png)
+
+*Gel-doc figure 1.*
+
+![SDS-PAGE gel-doc figure 2](../images/sds-page-gel-doc-2.png)
+
+*Gel-doc figure 2.*
