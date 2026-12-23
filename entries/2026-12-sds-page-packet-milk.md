@@ -1,4 +1,4 @@
-use# SDS-PAGE, packet milk sample
+# SDS-PAGE, packet milk sample
 
 12 to 14 December 2026
 
