@@ -10,10 +10,6 @@ On 23 December I observed the biofilm chamber work and helped clean the chamber.
 
 There are stories behind this. I stayed for longer hours when he was busy. He asked me to keep the anode and cathode media to cool down at room temperature, then I put them in the fridge. I also saw how he used glue gun and other stuff to make that chamber, and I saw how he does the optimization process.
 
-![Foil capped tubes](../images/biofilm-tubes-dec-23-2026.jpg)
-
-*Foil capped tubes, 23 December 2026.*
-
 To be clear, if anyone asks me to do it from scratch, I can do it with SOP. I am able to do it. I have the expertise and the experience of observing and helping whenever he needs, but I do not regularly do it, so I do not fully claim I do it regularly.
 
 ## What I learned
