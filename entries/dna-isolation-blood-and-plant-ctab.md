@@ -21,3 +21,8 @@ Blood sample in small tube, October 2025.
 Plant leaf sample for CTAB method DNA isolation, October 2025.
 
 As far as I remember, we used leaf back then, homogenised with mortar, used lysis buffer, and observed with microscope, and helped others. The middle steps of CTAB method: leaf tissue ground in mortar, CTAB lysis buffer added to break the cells and remove polysaccharides and polyphenols, incubated warm, chloroform-isoamyl alcohol separation, centrifugation, DNA precipitated with cold isopropanol, pellet washed with ethanol, dried and dissolved for use.
+
+## Documents
+
+- [Blood sample based DNA isolation, written report (PDF)](../docs/blood-sample-dna-isolation.pdf)
+
