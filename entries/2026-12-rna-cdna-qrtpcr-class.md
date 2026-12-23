@@ -86,3 +86,15 @@ Applied Biosystems VeritiPro basic PCR (Taq) run, 21 December 2026. Run ID `2026
 - [Updated corrected lab note](../docs/lab-note-corrected.pdf)
 - [qRT-PCR protocol](../docs/qrtpcr-protocol.pdf)
 - [RNA isolation, cDNA synthesis and qPCR: complete explanation with reagent roles](../docs/rna-cdna-qpcr-complete-explanation.pdf)
+
+## 23 December 2026
+
+I am very grateful to Jakia apu. She did her best to teach us RNA extraction methods and the other steps, and when I asked for more guidance, she really showed me how all of this is done. I am really glad to be a part of this lab. This is fantastic. I did this multiple times as well as today.
+
+![Upper layer was taken, lower part was discarded](../images/rna-upper-layer-taken-dec-23-2026.jpg)
+
+Upper layer was taken, lower part was discarded.
+
+### What I learned
+
+The upper aqueous layer is taken carefully for RNA, the lower part is discarded, and the interphase must not be disturbed.
