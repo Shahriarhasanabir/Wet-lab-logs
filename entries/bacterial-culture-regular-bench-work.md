@@ -14,6 +14,8 @@ In my lab, when the autoclave gets stuck due to pressure, I fix that by releasin
 
 Different kinds of culture techniques: slab, pour, DLA, streak via inoculating loop or cotton bud, spread using glass spreader or cotton bud. Use of vertical and horizontal laminar air flow machine, aseptic techniques, using alcohol to first disinfect my hands properly, GLP, standard operating protocols, and many more.
 
+Mehedi bhai also taught me about selective media choice. He said XLD is a great media for distinguishing Proteus, Salmonella and Citrobacter, and it is better than SS agar for this. Salmonella and Citrobacter can both give black centre colonies on XLD, so colony colour alone is not final identification and biochemical confirmation is still needed.
+
 ## Photos
 
 ![Culture plates at 10^-6 dilution, December 2026](../images/bacterial-culture-plates-dec-2026.jpg)
@@ -39,3 +41,23 @@ Lab bench, microscope, shaker and incubator, May 2026.
 ![Vertical and horizontal laminar air flow](../images/laminar-air-flow-vertical-horizontal.jpg)
 
 Vertical and horizontal laminar air flow machines, May 2026.
+
+![BIOBASE biosafety cabinet](../images/biobase-biosafety-cabinet-dec-2026.jpg)
+
+BIOBASE biosafety cabinet in the lab, December 2026.
+
+![Streaking work with EMB tubes in biosafety cabinet](../images/emb-tubes-streaking-cabinet-dec-2026.jpg)
+
+Streaking work in the biosafety cabinet, EMB tubes M1 to M12 in the rack, December 2026.
+
+![EMB plate M7 and M8](../images/emb-plate-m7-m8-dec-2026.jpg)
+
+EMB plate, M7 and M8 halves, pink colonies, December 2026.
+
+![Labelling tubes in biosafety cabinet](../images/labelling-tubes-cabinet-dec-2026.jpg)
+
+Labelling tubes in the biosafety cabinet, December 2026.
+
+![Freezer stocks labelled EMB, NA and XLD](../images/freezer-stocks-emb-na-xld-dec-2026.jpg)
+
+Freezer stocks labelled by media, EMB, NA and XLD, December 2026.
